@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <link rel="icon" href="data:," />
+    <title>Find Us Online</title>
+    <meta name="description" content="Every place Shelly &amp; Wally's Cozy Corner and The Analog Corner live — our store, YouTube, Pinterest, Instagram, Facebook, and Threads." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://theanalogcorner.com/" />
+    <meta property="og:title" content="Find Us Online — Shelly &amp; Wally's Cozy Corner" />
+    <meta property="og:description" content="Every place Shelly &amp; Wally's Cozy Corner and The Analog Corner live — our store, YouTube, Pinterest, Instagram, Facebook, and Threads." />
+    <meta property="og:image" content="https://theanalogcorner.com/og-cover.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="The Cozy Corner crew — Shelly the Shiba, Wally the teddy bear, Fonzie the Fox, Bob the Beaver, and Ollie the Owl — in matching plaid shirts at their workbench." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Find Us Online — Shelly &amp; Wally's Cozy Corner" />
+    <meta name="twitter:description" content="Every place Shelly &amp; Wally's Cozy Corner and The Analog Corner live — our store, YouTube, Pinterest, Instagram, Facebook, and Threads." />
+    <meta name="twitter:image" content="https://theanalogcorner.com/og-cover.jpg" />
+    <meta name="twitter:image:alt" content="The Cozy Corner crew — Shelly the Shiba, Wally the teddy bear, Fonzie the Fox, Bob the Beaver, and Ollie the Owl — in matching plaid shirts at their workbench." />
+    <style>
+      * { box-sizing: border-box; }
+      html { -webkit-text-size-adjust: 100%; }
+      body {
+        margin: 0;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        background: #FFF6E8;
+        color: #2B1600;
+        line-height: 1.5;
+        padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+      }
+      .wrap {
+        max-width: 680px;
+        margin: 0 auto;
+        padding: 28px 20px 48px;
+      }
+      h1 {
+        font-size: 2.6rem;
+        line-height: 1.1;
+        margin: 8px 0 14px;
+        font-weight: 800;
+        letter-spacing: -0.02em;
+        color: #2B1600;
+      }
+      .intro {
+        font-size: 1.35rem;
+        font-weight: 700;
+        line-height: 1.45;
+        margin: 0 0 10px;
+        color: #4A2C00;
+      }
+      .hint {
+        font-size: 1.1rem;
+        font-weight: 600;
+        margin: 0 0 28px;
+        color: #5C3A00;
+      }
+      .links {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+      }
+      .link-btn {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        width: 100%;
+        min-height: 96px;
+        padding: 20px 22px;
+        border-radius: 20px;
+        text-decoration: none;
+        border: 3px solid #2B1600;
+        box-shadow: 0 4px 0 #2B1600;
+        transition: transform 0.1s ease, box-shadow 0.1s ease;
+      }
+      .link-btn:active {
+        transform: translateY(3px);
+        box-shadow: 0 1px 0 #2B1600;
+      }
+      .link-btn:focus-visible {
+        outline: 5px solid #005FCC;
+        outline-offset: 3px;
+      }
+      .icon {
+        flex: 0 0 64px;
+        width: 64px;
+        height: 64px;
+        border-radius: 16px;
+        display: grid;
+        place-items: center;
+        background: #fff;
+        border: 2.5px solid #2B1600;
+      }
+      .icon svg { width: 36px; height: 36px; display: block; }
+      .text { flex: 1; min-width: 0; }
+      .name {
+        display: block;
+        font-size: 1.55rem;
+        font-weight: 800;
+        line-height: 1.2;
+        color: #2B1600;
+      }
+      .desc {
+        display: block;
+        font-size: 1.08rem;
+        font-weight: 600;
+        line-height: 1.35;
+        margin-top: 4px;
+        color: #3D2200;
+      }
+      .arrow {
+        flex: 0 0 auto;
+        font-size: 2rem;
+        font-weight: 800;
+        line-height: 1;
+        color: #2B1600;
+      }
+      /* Distinct warm fills — all keep dark text for high contrast */
+      .c-store    { background: #FFD98A; }
+      .c-youtube  { background: #FFB3A7; }
+      .c-pinterest{ background: #FFC4D6; }
+      .c-instagram{ background: #D9C2FF; }
+      .c-facebook { background: #A8D8FF; }
+      .c-threads  { background: #A8E6B8; }
+
+      .soon {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        width: 100%;
+        min-height: 96px;
+        padding: 20px 22px;
+        border-radius: 20px;
+        border: 3px dashed #6B4A12;
+        background: #FFFDF8;
+      }
+      .soon .name { color: #4A2C00; }
+      .soon .desc { color: #5C3A00; }
+      .soon-badge {
+        flex: 0 0 auto;
+        font-size: 1rem;
+        font-weight: 800;
+        background: #FFE9B8;
+        border: 2px solid #2B1600;
+        border-radius: 999px;
+        padding: 8px 14px;
+        color: #2B1600;
+        white-space: nowrap;
+      }
+      footer {
+        margin-top: 36px;
+        padding-top: 22px;
+        border-top: 3px solid #E8C87A;
+      }
+      footer p {
+        font-size: 1.15rem;
+        font-weight: 700;
+        margin: 0;
+        color: #4A2C00;
+        line-height: 1.5;
+      }
+      @media (max-width: 420px) {
+        h1 { font-size: 2.25rem; }
+        .intro { font-size: 1.25rem; }
+        .name { font-size: 1.4rem; }
+        .icon { flex-basis: 56px; width: 56px; height: 56px; }
+        .icon svg { width: 32px; height: 32px; }
+        .link-btn, .soon { padding: 18px 16px; gap: 14px; }
+        .soon { flex-wrap: wrap; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .link-btn { transition: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <h1>Find Us Online</h1>
+      <p class="intro">Every place Shelly &amp; Wally&rsquo;s Cozy Corner and The Analog Corner live &mdash; tap one to go see.</p>
+      <p class="hint">Each button is big and bold &mdash; just tap it and it will take you right there.</p>
+
+      <ul class="links">
+        <li>
+          <a class="link-btn c-store" href="https://baxtershelly.gumroad.com" target="_blank" rel="noopener noreferrer" aria-label="Shelly and Wally's Cozy Corner, our store on Gumroad. Opens in a new tab.">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#2B1600" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Shopping bag icon"><path d="M6 7h12l1 13H5L6 7Z"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/></svg>
+            </span>
+            <span class="text">
+              <span class="name">Shelly &amp; Wally&rsquo;s Cozy Corner &mdash; Our Store</span>
+              <span class="desc">Our Gumroad shop &mdash; planners, devotionals, and cozy downloads.</span>
+            </span>
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </li>
+
+        <li>
+          <a class="link-btn c-youtube" href="https://www.youtube.com/@TheAnalogCorner" target="_blank" rel="noopener noreferrer" aria-label="The Analog Corner on YouTube. Opens in a new tab.">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="#C81E1E" role="img" aria-label="YouTube play button icon"><rect x="2" y="5" width="20" height="14" rx="4" fill="#C81E1E"/><path d="M10 9.5v5l4.5-2.5L10 9.5Z" fill="#fff"/></svg>
+            </span>
+            <span class="text">
+              <span class="name">The Analog Corner on YouTube</span>
+              <span class="desc">Our videos &mdash; quiet, cozy, and made to slow down with.</span>
+            </span>
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </li>
+
+        <li>
+          <a class="link-btn c-pinterest" href="https://www.pinterest.com/shellyandwallyscozycorner/" target="_blank" rel="noopener noreferrer" aria-label="Pinterest. Opens in a new tab.">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="#B60023" role="img" aria-label="Pinterest letter P icon"><circle cx="12" cy="12" r="10" fill="#B60023"/><text x="12" y="17" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="13" fill="#fff">P</text></svg>
+            </span>
+            <span class="text">
+              <span class="name">Pinterest</span>
+              <span class="desc">Pins and ideas from the Cozy Corner.</span>
+            </span>
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </li>
+
+        <li>
+          <a class="link-btn c-instagram" href="https://www.instagram.com/shellyandwallyscozycorner/" target="_blank" rel="noopener noreferrer" aria-label="Instagram. Opens in a new tab.">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#7B2D8B" stroke-width="2" role="img" aria-label="Instagram camera icon"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.3" fill="#7B2D8B" stroke="none"/></svg>
+            </span>
+            <span class="text">
+              <span class="name">Instagram</span>
+              <span class="desc">Photos, updates, and everyday cozy moments.</span>
+            </span>
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </li>
+
+        <li>
+          <a class="link-btn c-facebook" href="https://www.facebook.com/profile.php?id=61597753712191" target="_blank" rel="noopener noreferrer" aria-label="Facebook Page. Opens in a new tab.">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="#0B5CAD" role="img" aria-label="Facebook letter f icon"><circle cx="12" cy="12" r="10" fill="#0B5CAD"/><text x="12" y="17.5" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="14" fill="#fff">f</text></svg>
+            </span>
+            <span class="text">
+              <span class="name">Facebook Page</span>
+              <span class="desc">Say hello and follow along on Facebook.</span>
+            </span>
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </li>
+
+        <li>
+          <a class="link-btn c-threads" href="https://www.threads.com/@shellyandwallyscozycorner" target="_blank" rel="noopener noreferrer" aria-label="Threads. Opens in a new tab.">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#2B1600" stroke-width="2" stroke-linecap="round" role="img" aria-label="At sign icon for Threads"><circle cx="12" cy="12" r="4"/><path d="M16 12v1.5a2.5 2.5 0 0 0 5 0V12a9 9 0 1 0-3.5 7.5"/></svg>
+            </span>
+            <span class="text">
+              <span class="name">Threads</span>
+              <span class="desc">Short posts and cozy updates from the Cozy Corner.</span>
+            </span>
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </li>
+      </ul>
+
+      <footer>
+        <p>No longer silent, never bragging or begging &mdash; if we brag, it&rsquo;s on God who supplies all we need.</p>
+      </footer>
+    </main>
+  </body>
+</html>
